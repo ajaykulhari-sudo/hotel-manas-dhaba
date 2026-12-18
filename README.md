@@ -8,12 +8,16 @@ python3 -m http.server 4522
 
 ## Files
 
+This site uses the Kachnar layout (DigiStay template-1): the same `styles.css` and `script.js` from `ajaykulhari-sudo/kachnar`, re-coloured and pointed at this property.
+
 | File | What |
 |---|---|
-| `index.html` | The whole site, in this order: hero + booking bar, Stay (4 room types), Eat, Celebrate (party plot + banquet), Made for the road, Photos, Find us, Good to know |
-| `styles.css` | Design system and responsive rules (breakpoints at 1080, 860 and 600px) |
-| `script.js` | Booking deep link, WhatsApp links, room photo dots, reveal-on-scroll, gallery filter + lightbox, floating Book / WhatsApp buttons |
-| `images/` | 40 photos from the booking engine, resized to ≤1800px. The food shots are cropped to remove the poster text. |
+| `index.html` | Home: hero, booking bar, welcome, rooms, restaurant feature, facilities, gallery, reviews, location, CTA |
+| `rooms.html` | Superior, Super Deluxe, Classic Deluxe and Premium, each with specs and amenities |
+| `facilities.html` | The Hotel: restaurant, party plot, banquet hall, for the road, front desk, policies |
+| `gallery.html` | Photos grouped by hotel, rooms, restaurant, weddings and events |
+| `contact.html` | Enquiry form (opens an email to the hotel), phone, address, map, directions |
+| `images/` | 33 photos from the booking engine |
 
 ## Booking
 
@@ -41,15 +45,8 @@ python3 -m http.server 4522
 
 ## Design
 
-The look is meant to be a bold highway house, and deliberately different from the other DigiStay hotel sites.
-
-- **Palette:** rice `#F6EFE3`, ink `#191613`, chilli `#C2361F`, turmeric `#E7A532`, leaf green `#23483A`.
-- **Type:** Bricolage Grotesque (display) + Figtree (body).
-- **Signature pieces:**
-  - a photo collage hero with a rotating "Open 7:30 AM to midnight" stamp;
-  - a scrolling facts ticker;
-  - big capacity numbers on the event venues;
-  - a green food section with tilted dish cards;
-  - a chilli-red footer.
-- **Mobile:** fixed "Book a room" bar plus a WhatsApp button.
-- **Motion:** respects `prefers-reduced-motion`.
+- **Layout:** Kachnar's layout, page for page.
+- **Banner photo:** only the night photo of the building, on every page hero and CTA banner. The owner preferred it over the other exterior shots.
+- **Palette:** the logo red `#A8322A` and a dark brown `#2B1A16` replace Kachnar's green, on a near-white background.
+- **Fonts:** Fraunces + Inter, as in Kachnar.
+- **Copy:** headlines have no italic words, and there's no section numbering.
